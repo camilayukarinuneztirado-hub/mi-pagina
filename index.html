@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nutipaper</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+<!-- ============ PANTALLA DE ACCESO ============ -->
+<section id="vista-auth" class="auth">
+  <div class="auth-card">
+    <h1 class="logo">Nutipaper</h1>
+    <p data-i18n="tagline"></p>
+    <select class="lang-select"></select>
+
+    <div class="tabs">
+      <button class="tab activo" data-tab="login" data-i18n="login"></button>
+      <button class="tab" data-tab="registro" data-i18n="register"></button>
+    </div>
+
+    <form id="form-login" class="form">
+      <input id="login-user" data-i18n-ph="username" autocomplete="username">
+      <input id="login-pass" type="password" data-i18n-ph="password" autocomplete="current-password">
+      <button class="btn" type="submit" data-i18n="login"></button>
+    </form>
+
+    <form id="form-registro" class="form oculto">
+      <input id="reg-nick" data-i18n-ph="nickname">
+      <input id="reg-user" data-i18n-ph="username" autocomplete="username">
+      <input id="reg-pass" type="password" data-i18n-ph="password" autocomplete="new-password">
+      <button class="btn" type="submit" data-i18n="register"></button>
+    </form>
+
+    <p id="auth-error" class="error"></p>
+    <button id="btn-invitado" class="btn btn-sec" data-i18n="guest"></button>
+  </div>
+</section>
+
+<!-- ============ APLICACIÓN ============ -->
+<div id="app" class="oculto">
+  <header class="top">
+    <h1 class="logo">Nutipaper</h1>
+    <nav id="menu">
+      <button data-sec="productos" data-cat="Todos" data-i18n="cat_Todos"></button>
+      <button data-sec="productos" data-cat="Navidad" data-i18n="cat_Navidad"></button>
+      <button data-sec="productos" data-cat="Cumpleaños" data-i18n="cat_Cumpleaños"></button>
+      <button data-sec="productos" data-cat="Escolares" data-i18n="cat_Escolares"></button>
+      <button data-sec="presupuesto" data-i18n="budget"></button>
+      <button data-sec="resenas" data-i18n="reviews"></button>
+      <button data-sec="quejas" data-i18n="complaints"></button>
+      <button data-sec="contacto" data-i18n="contact"></button>
+    </nav>
+    <div class="acciones">
+      <button id="btn-carrito" class="btn-icon">🛒 <span id="badge">0</span></button>
+      <button id="btn-perfil" class="btn-icon" data-i18n="profile"></button>
+    </div>
+  </header>
+
+  <main>
+    <section id="sec-productos" class="seccion">
+      <h2 id="titulo-cat"></h2>
+      <div id="grid" class="grid"></div>
+    </section>
+
+    <section id="sec-presupuesto" class="seccion oculto">
+      <h2 data-i18n="budgetTitle"></h2>
+      <div class="caja form">
+        <input id="pres-monto" type="number" min="0" data-i18n-ph="amount">
+        <select id="pres-cat"></select>
+        <button id="pres-ver" class="btn" data-i18n="seeOptions"></button>
+      </div>
+      <div id="pres-resultado" class="grid"></div>
+    </section>
+
+    <section id="sec-resenas" class="seccion oculto">
+      <h2 data-i18n="reviews"></h2>
+      <form id="form-resena" class="caja form">
+        <select id="res-estrellas">
+          <option value="5">★★★★★</option>
+          <option value="4">★★★★☆</option>
+          <option value="3">★★★☆☆</option>
+          <option value="2">★★☆☆☆</option>
+          <option value="1">★☆☆☆☆</option>
+        </select>
+        <textarea id="res-texto" rows="3" data-i18n-ph="reviewText" required></textarea>
+        <button class="btn" type="submit" data-i18n="publish"></button>
+      </form>
+      <div id="lista-resenas"></div>
+    </section>
+
+    <section id="sec-quejas" class="seccion oculto">
+      <h2 data-i18n="complaintsTitle"></h2>
+      <form id="form-queja" class="caja form">
+        <select id="queja-tipo">
+          <option value="queja" data-i18n="complaint"></option>
+          <option value="recomendacion" data-i18n="suggestion"></option>
+        </select>
+        <textarea id="queja-texto" rows="5" data-i18n-ph="complaintText" required></textarea>
+        <button class="btn" type="submit" data-i18n="send"></button>
+        <p id="queja-msg"></p>
+      </form>
+    </section>
+
+    <section id="sec-contacto" class="seccion oculto">
+      <h2 data-i18n="contact"></h2>
+      <div class="caja contacto">
+        <a id="link-wa" class="btn" target="_blank" rel="noopener" href="https://wa.me/526694517540">💬 WhatsApp: 669 451 7540</a>
+        <a id="link-ig" class="btn btn-sec" target="_blank" rel="noopener" href="https://www.instagram.com/nutipaper/">📸 Instagram: @nutipaper</a>
+      </div>
+    </section>
+  </main>
+</div>
+
+<!-- ============ CARRITO ============ -->
+<aside id="carrito" class="panel oculto">
+  <div class="panel-head">
+    <h3 data-i18n="cart"></h3>
+    <button id="cerrar-carrito" class="x">✕</button>
+  </div>
+  <div id="carrito-items"></div>
+  <button id="btn-pedido" class="btn" data-i18n="placeOrder"></button>
+</aside>
+
+<!-- ============ PERFIL ============ -->
+<div id="modal-perfil" class="modal oculto">
+  <div class="modal-card">
+    <div class="panel-head">
+      <h3 data-i18n="profile"></h3>
+      <button id="cerrar-perfil" class="x">✕</button>
+    </div>
+
+    <div id="perfil-cuenta" class="form">
+      <label data-i18n="nickname"></label>
+      <input id="per-nick">
+      <label data-i18n="username"></label>
+      <input id="per-user">
+      <label data-i18n="newPassword"></label>
+      <input id="per-pass" type="password">
+    </div>
+
+    <p id="perfil-invitado" class="oculto" data-i18n="guestNote"></p>
+    <label data-i18n="language"></label>
+    <select class="lang-select"></select>
+    <p id="perfil-msg" class="error"></p>
+    <button id="per-guardar" class="btn" data-i18n="save"></button>
+    <button id="per-salir" class="btn btn-sec" data-i18n="logout"></button>
+  </div>
+</div>
+
+<!-- ============ CHAT ============ -->
+<button id="chat-btn" class="chat-btn">💬</button>
+
+<div id="chat" class="chat oculto">
+  <div class="panel-head">
+    <h3 data-i18n="chatTitle"></h3>
+    <button id="cerrar-chat" class="x">✕</button>
+  </div>
+  <div id="chat-msgs" class="chat-msgs"></div>
+  <form id="chat-form" class="chat-form">
+    <input id="chat-input" data-i18n-ph="chatPlaceholder" autocomplete="off">
+    <button class="btn" data-i18n="send"></button>
+  </form>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

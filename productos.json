@@ -1,0 +1,195 @@
+
+[
+  {
+    "id": 1,
+    "nombre": "Esferas personalizadas",
+    "categoria": "Navidad",
+    "descripcion": "Esferas navideñas con nombre y diseño especial.",
+    "precio": 50,
+    "foto": "https://i.pinimg.com/736x/ea/c8/63/eac863de4f9e3d529db876469a9ad4fa.jpg"
+  },
+  {
+    "id": 2,
+    "nombre": "Gorros de Santa personalizados",
+    "categoria": "Navidad",
+    "descripcion": "Gorritos navideños personalizados.",
+    "precio": 25,
+    "foto": "https://i.pinimg.com/736x/6b/eb/d1/6bebd184f1b768daeca2b02e2e03e9c9.jpg"
+  },
+  {
+    "id": 3,
+    "nombre": "Tags navideños",
+    "categoria": "Navidad",
+    "descripcion": "Etiquetas bonitas para tus regalos.",
+    "precio": 10,
+    "foto": "https://i.pinimg.com/1200x/33/8c/a5/338ca5c43f6e2e78041fbc2908c585c8.jpg"
+  },
+  {
+    "id": 4,
+    "nombre": "Vasos navideños personalizados",
+    "categoria": "Navidad",
+    "descripcion": "Vasos decorados para Navidad.",
+    "precio": 55,
+    "foto": "https://i.pinimg.com/736x/5d/e9/cc/5de9cc1d6c0e65e271254df30fc47e0b.jpg"
+  },
+  {
+    "id": 5,
+    "nombre": "Gorros de cumpleaños",
+    "categoria": "Cumpleaños",
+    "descripcion": "Gorritos personalizados para fiestas.",
+    "precio": 25,
+    "foto": "https://i.pinimg.com/736x/90/55/df/9055df30e9293d3792c4b325960feb90.jpg"
+  },
+  {
+    "id": 6,
+    "nombre": "Sobreplatos",
+    "categoria": "Cumpleaños",
+    "descripcion": "Decoración especial para tu mesa.",
+    "precio": 25,
+    "foto": "https://i.pinimg.com/736x/a6/ff/ed/a6ffed1dc19b5a27e88b996816fe7bde.jpg"
+  },
+  {
+    "id": 7,
+    "nombre": "Sobres de dinero personalizados",
+    "categoria": "Cumpleaños",
+    "descripcion": "Sobres especiales para regalar dinero.",
+    "precio": 25,
+    "foto": "https://i.pinimg.com/736x/52/05/d4/5205d40f7f245e500958d23f1f025568.jpg"
+  },
+  {
+    "id": 8,
+    "nombre": "Plantilla de stickers personalizados",
+    "categoria": "Cumpleaños",
+    "descripcion": "Stickers con la temática de tu fiesta.",
+    "precio": 25,
+    "foto": "https://i.pinimg.com/736x/f9/9f/1f/f99f1fa6a808072c78208192c4743dae.jpg"
+  },
+  {
+    "id": 9,
+    "nombre": "Vasos personalizados",
+    "categoria": "Cumpleaños",
+    "descripcion": "Vasos con nombre, edad o personaje.",
+    "precio": 55,
+    "foto": "https://i.pinimg.com/736x/cb/8c/cc/cb8ccc6c3c93da8b84de85711c3c0b51.jpg"
+  },
+  {
+    "id": 10,
+    "nombre": "Cupcake toppers",
+    "categoria": "Cumpleaños",
+    "descripcion": "Decoración para tus cupcakes.",
+    "precio": 5,
+    "foto": "https://i.pinimg.com/1200x/fb/d4/5e/fbd45e68131074440a91ac828966024c.jpg"
+  },
+  {
+    "id": 11,
+    "nombre": "Cake toppers",
+    "categoria": "Cumpleaños",
+    "descripcion": "Un toque especial para tu pastel.",
+    "precio": 100,
+    "foto": "https://i.pinimg.com/1200x/dc/6a/63/dc6a636343a3871ca05170ead0a0adc5.jpg"
+  },
+  {
+    "id": 12,
+    "nombre": "Banners con cabezas",
+    "categoria": "Cumpleaños",
+    "descripcion": "Banners personalizados con fotografías.",
+    "precio": 200,
+    "foto": "https://i.pinimg.com/1200x/01/46/4e/01464ea3455b4e8bf71ed74480eabcb5.jpg"
+  },
+  {
+    "id": 13,
+    "nombre": "Tatuajes temporales",
+    "categoria": "Cumpleaños",
+    "descripcion": "Tatuajes para tus invitados.",
+    "precio": 200,
+    "foto": "https://i.pinimg.com/736x/43/bc/76/43bc7683fff86628383efdbac0aabfcf.jpg"
+  },
+  {
+    "id": 14,
+    "nombre": "Lentes personalizados",
+    "categoria": "Cumpleaños",
+    "descripcion": "Lentes divertidos para fiestas.",
+    "precio": 50,
+    "foto": "https://i.pinimg.com/1200x/82/cc/e8/82cce8c96a70927a31b95437d0b29360.jpg"
+  },
+  {
+    "id": 15,
+    "nombre": "Popotes personalizados",
+    "categoria": "Cumpleaños",
+    "descripcion": "Popotes decorados para celebrar.",
+    "precio": 10,
+    "foto": "https://i.pinimg.com/736x/46/d6/06/46d6066d19ac7efe4dcb5502bc7d10f5.jpg"
+  },
+  {
+    "id": 16,
+    "nombre": "Libros de colorear",
+    "categoria": "Cumpleaños",
+    "descripcion": "Libritos para entretener a los pequeños.",
+    "precio": 15,
+    "foto": "https://i.pinimg.com/736x/e7/e0/86/e7e086bba988dc55b87fbfe9fefe0176.jpg"
+  },
+  {
+    "id": 17,
+    "nombre": "Imanes personalizados",
+    "categoria": "Cumpleaños",
+    "descripcion": "Recuerdos personalizados para invitados.",
+    "precio": 50,
+    "foto": "https://i.pinimg.com/736x/a1/d3/fa/a1d3fa0b7fec94fb554f0e575322827f.jpg"
+  },
+  {
+    "id": 18,
+    "nombre": "Llaveros",
+    "categoria": "Cumpleaños",
+    "descripcion": "Llaveros personalizados para regalar.",
+    "precio": 50,
+    "foto": "https://i.pinimg.com/736x/ad/b9/68/adb9685357c43b62ff8407dbcc1babf2.jpg"
+  },
+  {
+    "id": 19,
+    "nombre": "Cajas personalizadas",
+    "categoria": "Cumpleaños",
+    "descripcion": "Cajitas para dulces y recuerdos.",
+    "precio": 150,
+    "foto": "https://i.pinimg.com/1200x/ff/ff/d4/ffffd4ac2735466f13a44f179019e6d4.jpg"
+  },
+  {
+    "id": 20,
+    "nombre": "Rasca rasca",
+    "categoria": "Cumpleaños",
+    "descripcion": "Tarjetas sorpresa para tus invitados.",
+    "precio": 10,
+    "foto": "https://i.pinimg.com/1200x/a3/bb/4a/a3bb4aefb4b768b8d96ee10a1ea4f067.jpg"
+  },
+  {
+    "id": 21,
+    "nombre": "Etiquetas para botellas",
+    "categoria": "Cumpleaños",
+    "descripcion": "Etiquetas con tu temática favorita.",
+    "precio": 20,
+    "foto": "https://i.pinimg.com/736x/25/4e/9d/254e9ded88d54d3244408b467a615fb1.jpg"
+  },
+  {
+    "id": 22,
+    "nombre": "Etiquetas escolares",
+    "categoria": "Escolares",
+    "descripcion": "Identifica tus útiles escolares.",
+    "precio": 20,
+    "foto": "https://i.pinimg.com/1200x/c8/92/ad/c892adc2cd84fb79a8a45c4c8106325f.jpg"
+  },
+  {
+    "id": 23,
+    "nombre": "Tablas de multiplicar personalizadas",
+    "categoria": "Escolares",
+    "descripcion": "Aprende matemáticas con diseños bonitos.",
+    "precio": 120,
+    "foto": "https://i.pinimg.com/736x/47/0d/b8/470db8c5395c29208eb83e3ac3b5e17e.jpg"
+  },
+  {
+    "id": 24,
+    "nombre": "Tablas del abecedario",
+    "categoria": "Escolares",
+    "descripcion": "Abecedario ilustrado y personalizado.",
+    "precio": 240,
+    "foto": "https://i.pinimg.com/736x/51/40/20/5140202bc4df7b4dfb2f80b893178a93.jpg"
+  }
+]
